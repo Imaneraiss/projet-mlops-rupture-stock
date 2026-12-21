@@ -1,0 +1,18 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Données brutes (trop lourdes, on les retélécharge avec le script)
+data/raw/*
+!data/raw/.gitkeep
+
+# Suivi d'expériences local (MLflow)
+mlruns/
+
+# Secrets et fichiers d'éditeur
+.env
+.idea/
+.vscode/
+.DS_Store
