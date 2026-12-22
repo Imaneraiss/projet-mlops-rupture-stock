@@ -1,0 +1,13 @@
+{
+  "model_name": "stockout-risk-classifier",
+  "version": "1",
+  "algorithm": "lightgbm",
+  "run_id": "b96b6c1bf48e4bd1b9618ec10be24ece",
+  "metrics": {
+    "recall": 0.13948919449901767,
+    "precision": 0.7082294264339152,
+    "pr_auc": 0.458030653886507,
+    "positive_rate": 0.16288
+  },
+  "train_sha256": "0dcd07537325b5cd03716f6ae1fb837ea60a9699c877dae10f7584d503d94e4c"
+}
