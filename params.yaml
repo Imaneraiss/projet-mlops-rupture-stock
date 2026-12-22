@@ -8,3 +8,7 @@ simulation:
   extra_delay_days: 2       # jours de retard en cas d'incident
   avg_window_days: 28       # fenêtre de la moyenne des ventes passées
   rupture_threshold: 0      # rupture = stock de fin de journée <= 0
+features:
+  horizon_days: 3          # on prédit une rupture dans les 3 prochains jours
+split:
+    test_fraction: 0.25      # les 25 % de jours les plus récents servent de test
