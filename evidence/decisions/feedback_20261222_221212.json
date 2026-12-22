@@ -1,0 +1,14 @@
+{
+  "timestamp": "20261222_221212",
+  "n_feedback": 500,
+  "metrics_reelles": {
+    "recall": 0.14444444444444443,
+    "precision": 0.5652173913043478,
+    "pr_auc": 0.4757301356358984,
+    "positive_rate": 0.18
+  },
+  "decision": "retrain",
+  "reason": "recall réel 0.144 < 0.55",
+  "action": "py src/training/train.py --train-file data/processed/train_augmented.csv",
+  "train_augmented_rows": 38700
+}

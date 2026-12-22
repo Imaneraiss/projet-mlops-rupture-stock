@@ -1,0 +1,28 @@
+{
+  "timestamp": "20261222_221634",
+  "action": "non_promotion",
+  "challenger": 1,
+  "champion_before": 1,
+  "champion_after": 1,
+  "metrics_challenger": {
+    "recall": 0.13948919449901767,
+    "precision": 0.7082294264339152,
+    "pr_auc": 0.458030653886507,
+    "positive_rate": 0.16288
+  },
+  "metrics_champion": {
+    "recall": 0.13948919449901767,
+    "precision": 0.7082294264339152,
+    "pr_auc": 0.458030653886507,
+    "positive_rate": 0.16288
+  },
+  "rules": {
+    "min_pr_auc_gain": 0.005,
+    "max_recall_drop": 0.02
+  },
+  "reasons": [
+    "gain PR-AUC +0.0000 < 0.005 exigé"
+  ],
+  "test_file": "data/processed/test.csv",
+  "git_commit": "48275a1"
+}

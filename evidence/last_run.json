@@ -1,13 +1,13 @@
 {
   "model_name": "stockout-risk-classifier",
-  "version": "1",
+  "version": "2",
   "algorithm": "lightgbm",
-  "run_id": "b96b6c1bf48e4bd1b9618ec10be24ece",
+  "run_id": "723ec48831b64a6ca9bb59d68bcfbe7a",
   "metrics": {
-    "recall": 0.13948919449901767,
-    "precision": 0.7082294264339152,
-    "pr_auc": 0.458030653886507,
+    "recall": 0.14243614931237722,
+    "precision": 0.7268170426065163,
+    "pr_auc": 0.4678173222154301,
     "positive_rate": 0.16288
   },
-  "train_sha256": "0dcd07537325b5cd03716f6ae1fb837ea60a9699c877dae10f7584d503d94e4c"
+  "train_sha256": "01e79ef54e8ffecec893901e2d9c4d6a7c0a58a495fe24bbcb3cf6713991b89a"
 }
