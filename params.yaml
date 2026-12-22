@@ -1,0 +1,10 @@
+simulation:
+  seed: 42
+  initial_stock_days: 5     # stock initial = 5 jours de ventes moyennes
+  reorder_point_days: 3     # on commande quand le stock couvre moins de 3 jours
+  order_cover_days: 7       # une commande couvre 7 jours de ventes
+  lead_time_days: 2         # délai normal de livraison
+  delay_prob: 0.15          # probabilité d'un retard fournisseur
+  extra_delay_days: 2       # jours de retard en cas d'incident
+  avg_window_days: 28       # fenêtre de la moyenne des ventes passées
+  rupture_threshold: 0      # rupture = stock de fin de journée <= 0
