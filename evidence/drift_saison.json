@@ -1,0 +1,50 @@
+{
+  "overall": "alert",
+  "max_psi": 0.7929,
+  "features": {
+    "stock_end": {
+      "psi": 0.0454,
+      "status": "stable"
+    },
+    "stock_cover_days": {
+      "psi": 0.0934,
+      "status": "stable"
+    },
+    "stockout_today": {
+      "psi": 0.0,
+      "status": "stable"
+    },
+    "stockouts_last_7d": {
+      "psi": 0.007,
+      "status": "stable"
+    },
+    "sold_today": {
+      "psi": 0.0878,
+      "status": "stable"
+    },
+    "sold_lag_1": {
+      "psi": 0.0879,
+      "status": "stable"
+    },
+    "sold_lag_7": {
+      "psi": 0.0875,
+      "status": "stable"
+    },
+    "sell_price": {
+      "psi": 0.0098,
+      "status": "stable"
+    },
+    "snap": {
+      "psi": 0.0,
+      "status": "stable"
+    },
+    "is_event": {
+      "psi": 0.0,
+      "status": "stable"
+    },
+    "weekday_num": {
+      "psi": 0.7929,
+      "status": "alert"
+    }
+  }
+}

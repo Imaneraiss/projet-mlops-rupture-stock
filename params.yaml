@@ -42,7 +42,7 @@ drift:                            # seuils PSI + scénarios (tâche 5) : remplac
   scenarios:
     promo:                        # promo massive : prix -40 %, ventes passées +80 %
       - {op: scale, col: sell_price, value: 0.6}
-      - {op: scale, col: sales_lag_7, value: 1.8}
+      - {op: scale, col: sold_lag_7, value: 1.8}
     saison:                       # changement de saisonnalité : 60 % des lignes tombent un samedi
       - {op: set_value, col: weekday_num, value: 5, share: 0.6}
     corrupt:                      # données corrompues (cas d'échec de la gate)
