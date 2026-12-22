@@ -1,0 +1,110 @@
+[
+  {
+    "dataset": "train",
+    "check": "schema_colonnes",
+    "ok": true,
+    "detail": "ok"
+  },
+  {
+    "dataset": "train",
+    "check": "non_vide",
+    "ok": true,
+    "detail": "38200 lignes"
+  },
+  {
+    "dataset": "train",
+    "check": "types_numeriques",
+    "ok": true,
+    "detail": "ok"
+  },
+  {
+    "dataset": "train",
+    "check": "valeurs_manquantes",
+    "ok": true,
+    "detail": "max 0.000%"
+  },
+  {
+    "dataset": "train",
+    "check": "pas_de_valeur_infinie",
+    "ok": true,
+    "detail": "0 valeurs infinies"
+  },
+  {
+    "dataset": "train",
+    "check": "pas_de_valeur_negative_interdite",
+    "ok": true,
+    "detail": "ok"
+  },
+  {
+    "dataset": "train",
+    "check": "cible_binaire",
+    "ok": true,
+    "detail": "valeurs : ['0', '1'], NaN : 0"
+  },
+  {
+    "dataset": "train",
+    "check": "valeurs_aberrantes",
+    "ok": true,
+    "detail": "max 2.63%"
+  },
+  {
+    "dataset": "test",
+    "check": "schema_colonnes",
+    "ok": true,
+    "detail": "ok"
+  },
+  {
+    "dataset": "test",
+    "check": "non_vide",
+    "ok": true,
+    "detail": "12500 lignes"
+  },
+  {
+    "dataset": "test",
+    "check": "types_numeriques",
+    "ok": true,
+    "detail": "ok"
+  },
+  {
+    "dataset": "test",
+    "check": "valeurs_manquantes",
+    "ok": true,
+    "detail": "max 0.000%"
+  },
+  {
+    "dataset": "test",
+    "check": "pas_de_valeur_infinie",
+    "ok": true,
+    "detail": "0 valeurs infinies"
+  },
+  {
+    "dataset": "test",
+    "check": "pas_de_valeur_negative_interdite",
+    "ok": true,
+    "detail": "ok"
+  },
+  {
+    "dataset": "test",
+    "check": "cible_binaire",
+    "ok": true,
+    "detail": "valeurs : ['0', '1'], NaN : 0"
+  },
+  {
+    "dataset": "test",
+    "check": "valeurs_aberrantes",
+    "ok": true,
+    "detail": "max 2.61%"
+  },
+  {
+    "dataset": "split",
+    "check": "cible_hors_features",
+    "ok": true,
+    "detail": "ok"
+  },
+  {
+    "dataset": "split",
+    "check": "test_apres_train",
+    "ok": true,
+    "detail": "fin train 2016-01-12 / début test 2016-01-16"
+  }
+]

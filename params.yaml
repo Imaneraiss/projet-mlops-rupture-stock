@@ -12,11 +12,44 @@ features:
   horizon_days: 3          # on prédit une rupture dans les 3 prochains jours
 split:
     test_fraction: 0.25      # les 25 % de jours les plus récents servent de test
+
+
 train:
   train_file: data/processed/train.csv
   test_file: data/processed/test.csv
-  target: target
-  id_cols: [date, item_id, store_id, id, dept_id, cat_id, state_id]
+  target: target                 
+  id_cols: [date, item_id, store_id, id, dept_id, cat_id, state_id]   # colonnes jamais utilisées comme features
   seed: 42
-  threshold: 0.3
+  threshold: 0.5
   lightgbm: {n_estimators: 200, learning_rate: 0.05, num_leaves: 31}
+
+quality:                          # contrôles de données (tâche 2)
+  max_missing_rate: 0.01
+  outlier_iqr_factor: 5
+  max_outlier_share: 0.05
+
+gate:                             # quality gate (tâche 3) : à ajuster après le premier entraînement
+  min_recall: 0.60
+  min_precision: 0.30
+
+promotion:                        # stratégie de promotion (tâche 7)
+  min_pr_auc_gain: 0.005
+  max_recall_drop: 0.02
+
+drift:                            # seuils PSI + scénarios (tâche 5) : remplace les colonnes par les tiennes
+  psi_warn: 0.10
+  psi_alert: 0.25
+  scenarios:
+    promo:                        # promo massive : prix -40 %, ventes passées +80 %
+      - {op: scale, col: sell_price, value: 0.6}
+      - {op: scale, col: sales_lag_7, value: 1.8}
+    saison:                       # changement de saisonnalité : 60 % des lignes tombent un samedi
+      - {op: set_value, col: weekday_num, value: 5, share: 0.6}
+    corrupt:                      # données corrompues (cas d'échec de la gate)
+      - {op: set_nan, col: sales_lag_7, share: 0.30}
+      - {op: set_inf, col: sell_price, share: 0.05}
+
+feedback:                         # boucle de feedback (tâche 6)
+  file: data/feedback/feedback.csv
+  min_rows: 200
+  retrain_if_recall_below: 0.55

@@ -38,7 +38,8 @@ def make_features(df: pd.DataFrame) -> pd.DataFrame:
     df["sold_mean_7"] = g["sold_today"].transform(lambda s: s.rolling(7, min_periods=7).mean())
     df["sold_mean_28"] = g["sold_today"].transform(lambda s: s.rolling(28, min_periods=28).mean())
 
-    df["stock_cover_days"] = df["stock_end"] / df["sold_mean_7"].clip(lower=0.2)
+    df["stock_cover_days"] = (df["stock_end"] / df["sold_mean_7"].clip(lower=0.2)).clip(upper=40)
+
     df["stockout_today"] = df["stockout"]
     df["stockouts_last_7d"] = g["stockout"].transform(lambda s: s.rolling(7, min_periods=1).sum())
 
