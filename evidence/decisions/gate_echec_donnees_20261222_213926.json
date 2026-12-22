@@ -1,0 +1,40 @@
+{
+  "timestamp": "20261222_213926",
+  "scenario": "echec_donnees",
+  "model": "stockout-risk-classifier",
+  "version": "1",
+  "thresholds": {
+    "min_recall": 0.6,
+    "min_precision": 0.25
+  },
+  "metrics": null,
+  "data_checks_failed": [
+    {
+      "dataset": "test",
+      "check": "valeurs_manquantes",
+      "ok": false,
+      "detail": "{'sold_lag_7': 0.304}"
+    },
+    {
+      "dataset": "test",
+      "check": "pas_de_valeur_infinie",
+      "ok": false,
+      "detail": "631 valeurs infinies"
+    },
+    {
+      "dataset": "test",
+      "check": "valeurs_aberrantes",
+      "ok": false,
+      "detail": "{'sell_price': 0.05}"
+    }
+  ],
+  "decision": "reject",
+  "reasons": [
+    "données test/valeurs_manquantes : {'sold_lag_7': 0.304}",
+    "données test/pas_de_valeur_infinie : 631 valeurs infinies",
+    "données test/valeurs_aberrantes : {'sell_price': 0.05}"
+  ],
+  "test_file": "data/drift/corrupt.csv",
+  "test_sha256": "402c13f4b4d0651cc5f1ffa668762b52bfc279b8f7ff30e0ab91d6524a1fe41f",
+  "git_commit": "309b4dc"
+}

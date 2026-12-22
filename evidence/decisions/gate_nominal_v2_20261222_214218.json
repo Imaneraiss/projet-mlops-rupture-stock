@@ -1,0 +1,22 @@
+{
+  "timestamp": "20261222_214218",
+  "scenario": "nominal_v2",
+  "model": "stockout-risk-classifier",
+  "version": "1",
+  "thresholds": {
+    "min_recall": 0.1,
+    "min_precision": 0.7
+  },
+  "metrics": {
+    "recall": 0.13948919449901767,
+    "precision": 0.7082294264339152,
+    "pr_auc": 0.458030653886507,
+    "positive_rate": 0.16288
+  },
+  "data_checks_failed": [],
+  "decision": "accept",
+  "reasons": [],
+  "test_file": "data/processed/test.csv",
+  "test_sha256": "0c2aa10199d61da46b0467866cb615abae2ec87895a6fae9f568c73a8a715e0f",
+  "git_commit": "309b4dc"
+}
