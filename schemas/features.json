@@ -1,0 +1,51 @@
+{
+  "target": "target",
+  "features": [
+    "stock_end",
+    "stock_cover_days",
+    "stockout_today",
+    "stockouts_last_7d",
+    "sold_today",
+    "sold_lag_1",
+    "sold_lag_7",
+    "sold_mean_7",
+    "sold_mean_28",
+    "sell_price",
+    "snap",
+    "is_event",
+    "weekday_num",
+    "month"
+  ],
+  "nonneg": [
+    "stock_end",
+    "stock_cover_days",
+    "stockout_today",
+    "stockouts_last_7d",
+    "sold_today",
+    "sold_lag_1",
+    "sold_lag_7",
+    "sold_mean_7",
+    "sold_mean_28",
+    "sell_price",
+    "snap",
+    "is_event",
+    "weekday_num",
+    "month"
+  ],
+  "dtypes": {
+    "stock_end": "int64",
+    "stock_cover_days": "float64",
+    "stockout_today": "int64",
+    "stockouts_last_7d": "float64",
+    "sold_today": "int64",
+    "sold_lag_1": "float64",
+    "sold_lag_7": "float64",
+    "sold_mean_7": "float64",
+    "sold_mean_28": "float64",
+    "sell_price": "float64",
+    "snap": "int64",
+    "is_event": "int64",
+    "weekday_num": "int64",
+    "month": "int64"
+  }
+}

@@ -12,3 +12,11 @@ features:
   horizon_days: 3          # on prédit une rupture dans les 3 prochains jours
 split:
     test_fraction: 0.25      # les 25 % de jours les plus récents servent de test
+train:
+  train_file: data/processed/train.csv
+  test_file: data/processed/test.csv
+  target: target
+  id_cols: [date, item_id, store_id, id, dept_id, cat_id, state_id]
+  seed: 42
+  threshold: 0.3
+  lightgbm: {n_estimators: 200, learning_rate: 0.05, num_leaves: 31}
